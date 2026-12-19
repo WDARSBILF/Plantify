@@ -79,3 +79,100 @@ img {
   height: auto;
   display: block;
 }
+/* Link States (LVHA Order) */
+a:link {
+  color: var(--primary-green);
+  text-decoration: none;
+}
+
+a:visited {
+  color: var(--dark-green);
+}
+
+a:hover {
+  color: var(--accent-green);
+  text-decoration: underline;
+}
+
+a:active {
+  color: var(--text-color);
+}
+
+/* Sticky Header & Flexbox Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--primary-green);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.navbar {
+  display: none;
+  width: 100%;
+}
+
+.navbar.open {
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+}
+
+.nav-list > li > a {
+  display: block;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.nav-list > li > a:hover {
+  background-color: var(--light-green);
+  text-decoration: none;
+}
+
+.menu-btn,
+.theme-btn {
+  background-color: var(--light-green);
+  color: var(--dark-green);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.menu-btn:hover,
+.theme-btn:hover {
+  background-color: var(--primary-green);
+  color: #ffffff;
+}
