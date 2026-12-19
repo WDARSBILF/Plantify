@@ -1,36 +1,70 @@
-<main class="container py-5">
-  <h1 class="mb-4">Contact Us</h1>
-  <div class="row g-4">
-    <div class="col-12 col-md-7">
-      <form id="contactForm" novalidate>
-        <div class="mb-3">
-          <label for="name" class="form-label">Name</label>
-          <input type="text" class="form-control" id="name">
-        </div>
-        <div class="mb-3">
-          <label for="email" class="form-label">Email</label>
-          <input type="email" class="form-control" id="email">
-        </div>
-        <div class="mb-3">
-          <label for="phone" class="form-label">Phone</label>
-          <input type="tel" class="form-control" id="phone">
-        </div>
-        <div class="mb-3">
-          <label for="subject" class="form-label">Subject</label>
-          <input type="text" class="form-control" id="subject">
-        </div>
-        <div class="mb-3">
-          <label for="message" class="form-label">Message</label>
-          <textarea class="form-control" id="message" rows="4"></textarea>
-        </div>
-        <button type="submit" class="btn btn-success">Send</button>
-      </form>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLANTIFY | Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PLANTIFY</a>
+      <button id="menu-toggle" class="menu-btn" type="button" aria-label="Toggle navigation">☰</button>
+      <nav id="navbar" class="navbar" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" type="button">Dark Mode</button>
     </div>
-    <div class="col-12 col-md-5">
-      <h2 class="h4">Visit Us</h2>
-      <p>12 Green Street, Islamabad<br>Phone: 0300-1234567</p>
-      <h2 class="h4">Opening Hours</h2>
-      <p>Mon–Sat: 9 AM – 6 PM<br>Sunday: Closed</p>
+  </header>
+
+  <main class="container section">
+    <h1>Contact PLANTIFY</h1>
+    <p>Have a question about indoor or outdoor plant care? Send us a message below.</p>
+
+    <form id="contact-form" class="contact-form" novalidate>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="topic">Inquiry Type</label>
+        <select id="topic" name="topic" required>
+          <option value="">-- Choose an option --</option>
+          <option value="Indoor Plants">Indoor Plant Care</option>
+          <option value="Outdoor Plants">Outdoor Plant Care</option>
+          <option value="Order Inquiry">Plant Availability / Order</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> PLANTIFY. All rights reserved.</p>
+      <button id="back-to-top" type="button" class="back-top-btn">Back to top ↑</button>
     </div>
-  </div>
-</main>
+  </footer>
+</body>
+</html>
