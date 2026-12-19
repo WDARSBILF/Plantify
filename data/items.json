@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Aloe Vera",
+    "category": "Indoor",
+    "price": "Rs. 650",
+    "sunlight": "Bright indirect light",
+    "water": "Every 2–3 weeks",
+    "image": "images/aloe-vera.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Money Plant",
+    "category": "Indoor",
+    "price": "Rs. 500",
+    "sunlight": "Low to bright indirect light",
+    "water": "Once a week",
+    "image": "images/money-plant.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Peace Lily",
+    "category": "Indoor",
+    "price": "Rs. 1,200",
+    "sunlight": "Low to moderate indirect light",
+    "water": "Once a week (keep soil lightly moist)",
+    "image": "images/peace-lily.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Snake Plant",
+    "category": "Indoor",
+    "price": "Rs. 900",
+    "sunlight": "Low to bright indirect light",
+    "water": "Every 2–3 weeks",
+    "image": "images/snake-plant.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bougainvillea",
+    "category": "Outdoor",
+    "price": "Rs. 800",
+    "sunlight": "Full direct sunlight",
+    "water": "2–3 times a week",
+    "image": "images/bougainvillea.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Lavender",
+    "category": "Outdoor",
+    "price": "Rs. 950",
+    "sunlight": "Full direct sunlight",
+    "water": "Once or twice a week",
+    "image": "images/lavender.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rose",
+    "category": "Outdoor",
+    "price": "Rs. 700",
+    "sunlight": "Full direct sunlight (6+ hrs)",
+    "water": "3–4 times a week",
+    "image": "images/rose.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Sunflower",
+    "category": "Outdoor",
+    "price": "Rs. 550",
+    "sunlight": "Full direct sunlight",
+    "water": "3–4 times a week",
+    "image": "images/sunflower.jpg"
+  }
+]
