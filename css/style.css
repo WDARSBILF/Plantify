@@ -494,3 +494,44 @@ textarea:focus {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+/* Responsive Media Queries (Mobile-First) */
+@media (min-width: 600px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .gallery-controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #search-input {
+    max-width: 280px;
+  }
+
+  .plant-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .navbar {
+    display: block;
+    width: auto;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    padding-top: 0;
+    gap: 0.25rem;
+  }
+
+  .plant-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
