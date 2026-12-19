@@ -176,3 +176,120 @@ a:active {
   background-color: var(--primary-green);
   color: #ffffff;
 }
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+  color: #ffffff;
+  padding: 4.5rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #e8f5e9;
+  max-width: 600px;
+  margin: 0 auto 1.75rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: var(--primary-green);
+  color: #ffffff;
+  border: 2px solid var(--primary-green);
+  border-radius: 8px;
+  padding: 0.65rem 1.4rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--dark-green);
+  border-color: var(--dark-green);
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.hero .btn {
+  background-color: #ffffff;
+  color: var(--dark-green);
+  border-color: #ffffff;
+}
+
+.hero .btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.hero .btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Table & Pseudo-class Striping */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0 2rem;
+}
+
+.plant-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.plant-table th,
+.plant-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.plant-table th {
+  background-color: var(--primary-green);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.plant-table tbody tr:nth-child(even) {
+  background-color: var(--light-green);
+}
+
+/* Care List & Pseudo-element */
+.care-list {
+  list-style: none;
+  margin: 1rem 0 1.5rem;
+}
+
+.care-list li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.care-list li::before {
+  content: "🌿";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
