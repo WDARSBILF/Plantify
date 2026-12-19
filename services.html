@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLANTIFY | Plant Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PLANTIFY</a>
+      <button id="menu-toggle" class="menu-btn" type="button" aria-label="Toggle navigation">☰</button>
+      <nav id="navbar" class="navbar" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Our Plant Collection</h1>
+    <p>Browse our 4 indoor and 4 outdoor plants. Filter by category or search by name below.</p>
+
+    <div class="gallery-controls">
+      <div class="filter-buttons">
+        <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+        <button class="filter-btn" type="button" data-filter="Indoor">Indoor (4)</button>
+        <button class="filter-btn" type="button" data-filter="Outdoor">Outdoor (4)</button>
+      </div>
+      <input id="search-input" type="search" placeholder="Search plants by name..." aria-label="Search plants">
+    </div>
+
+    <div id="plant-grid" class="plant-grid">
+      <!-- JavaScript will dynamically load cards from data/items.json here -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> PLANTIFY. All rights reserved.</p>
+      <button id="back-to-top" type="button" class="back-top-btn">Back to top ↑</button>
+    </div>
+  </footer>
+</body>
+</html>
