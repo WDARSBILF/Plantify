@@ -72,3 +72,38 @@ const loadPlants = async () => {
 document.addEventListener('DOMContentLoaded', () => {
   loadPlants();
 });
+// Category filter and live search
+const setupGalleryControls = () => {
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const searchInput = document.getElementById('search-input');
+  if (filterButtons.length === 0 && !searchInput) return;
+
+  let activeCategory = 'all';
+
+  const applyFilters = () => {
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    const filtered = allPlants.filter((plant) => {
+      const matchesCategory = activeCategory === 'all' || plant.category === activeCategory;
+      const matchesSearch = plant.name.toLowerCase().includes(query);
+      return matchesCategory && matchesSearch;
+    });
+    renderPlants(filtered);
+  };
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCategory = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilters);
+  }
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupGalleryControls();
+});
