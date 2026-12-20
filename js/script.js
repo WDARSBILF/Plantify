@@ -181,3 +181,21 @@ const setupContactForm = () => {
 document.addEventListener('DOMContentLoaded', () => {
   setupContactForm();
 });
+// BOM features: dynamic footer year and Back to Top button
+const setupBomFeatures = () => {
+  const yearSpan = document.getElementById('year');
+  if (yearSpan) {
+    yearSpan.textContent = new Date().getFullYear();
+  }
+
+  const backTopBtn = document.getElementById('back-to-top');
+  if (backTopBtn) {
+    backTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupBomFeatures();
+});
