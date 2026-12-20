@@ -121,3 +121,25 @@ const setupMobileMenu = () => {
 document.addEventListener('DOMContentLoaded', () => {
   setupMobileMenu();
 });
+// Dark mode toggle with localStorage persistence
+const setupDarkMode = () => {
+  const themeBtn = document.getElementById('theme-toggle');
+  if (!themeBtn) return;
+
+  const savedTheme = localStorage.getItem('plantify-theme');
+  if (savedTheme === 'dark') {
+    document.body.classList.add('dark');
+    themeBtn.textContent = 'Light Mode';
+  }
+
+  themeBtn.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    const isDark = document.body.classList.contains('dark');
+    themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+    localStorage.setItem('plantify-theme', isDark ? 'dark' : 'light');
+  });
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupDarkMode();
+});
