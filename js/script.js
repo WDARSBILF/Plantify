@@ -107,3 +107,17 @@ const setupGalleryControls = () => {
 document.addEventListener('DOMContentLoaded', () => {
   setupGalleryControls();
 });
+// Mobile hamburger menu toggle
+const setupMobileMenu = () => {
+  const menuBtn = document.getElementById('menu-toggle');
+  const navbar = document.getElementById('navbar');
+  if (!menuBtn || !navbar) return;
+
+  menuBtn.addEventListener('click', () => {
+    navbar.classList.toggle('open');
+  });
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupMobileMenu();
+});
