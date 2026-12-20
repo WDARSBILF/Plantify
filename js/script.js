@@ -143,3 +143,41 @@ const setupDarkMode = () => {
 document.addEventListener('DOMContentLoaded', () => {
   setupDarkMode();
 });
+// Contact form validation (inline messages, no alert)
+const setupContactForm = () => {
+  const form = document.getElementById('contact-form');
+  const feedback = document.getElementById('form-feedback');
+  if (!form || !feedback) return;
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const topic = document.getElementById('topic').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    feedback.classList.remove('error', 'success');
+
+    if (name === '' || email === '' || topic === '' || message === '') {
+      feedback.textContent = 'Please fill out all required fields before submitting.';
+      feedback.classList.add('error');
+      return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email)) {
+      feedback.textContent = 'Please enter a valid email address (for example: you@example.com).';
+      feedback.classList.add('error');
+      return;
+    }
+
+    feedback.textContent = `Thank you, ${name}! Your message about "${topic}" has been received.`;
+    feedback.classList.add('success');
+    form.reset();
+  });
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupContactForm();
+});
